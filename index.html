@@ -1,0 +1,125 @@
+<!DOCTYPE html> <!-- Define el tipo de documento como HTML5 -->
+<html lang="es"> <!-- Indica que el idioma principal del contenido es español -->
+<head>
+  <meta charset="UTF-8"> <!-- Codificación de caracteres para soportar acentos y caracteres especiales -->
+  <title>Portal de Programas</title> <!-- Título que aparece en la pestaña del navegador -->
+
+  <style>
+    /* Estilos generales para el cuerpo de la página */
+    body {
+      margin: 0; /* Elimina el margen por defecto del navegador */
+      font-family: Arial, sans-serif; /* Fuente principal del texto */
+      background: linear-gradient(135deg,
+        rgb(125, 228, 99), /* Verde claro */
+        rgb(54, 162, 235), /* Azul */
+        rgb(255, 206, 86), /* Amarillo */
+        rgb(75, 192, 192), /* Verde agua */
+        rgb(153, 102, 255), /* Morado */
+        rgb(255, 159, 64)); /* Naranja */
+      background-size: 600% 600%; /* Tamaño del fondo para animación */
+      animation: fondoRGB 15s ease infinite; /* Aplica animación al fondo */
+      color: #333; /* Color del texto */
+      text-align: center; /* Centra el texto horizontalmente */
+    }
+
+    /* Animación del fondo para que se mueva suavemente */
+    @keyframes fondoRGB {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Estilo del encabezado principal */
+    header {
+      background-color: #fff; /* Fondo blanco */
+      padding: 20px; /* Espaciado interno */
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Sombra para dar profundidad */
+    }
+
+    /* Estilo del título dentro del encabezado */
+    h1 {
+      margin: 0; /* Elimina margen superior e inferior */
+      font-size: 24px; /* Tamaño del texto */
+      color: #d63384; /* Color rosa fuerte */
+    }
+
+    /* Contenedor del menú de botones */
+    .menu {
+      margin: 30px 0; /* Espaciado vertical */
+    }
+
+    /* Quita el subrayado de los enlaces */
+    .menu a {
+      text-decoration: none;
+    }
+
+    /* Estilo general para todos los botones del menú */
+    .menu button {
+      padding: 10px 20px; /* Espaciado interno */
+      margin: 10px; /* Separación entre botones */
+      font-size: 16px; /* Tamaño del texto */
+      cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+      border-radius: 8px; /* Bordes redondeados */
+      border: none; /* Sin borde */
+      color: white; /* Texto blanco */
+      transition: background-color 0.3s ease; /* Transición suave al cambiar color */
+    }
+
+    /* Estilo específico para el botón EMPLEADO */
+    .empleado { background-color: #e91e63; } /* Rosa fuerte */
+    .empleado:hover { background-color: #c2185b; } /* Rosa oscuro al pasar el mouse */
+
+    /* Estilo específico para el botón CUADRO */
+    .cuadro { background-color: #3f51b5; } /* Azul */
+    .cuadro:hover { background-color: #303f9f; } /* Azul más oscuro al pasar el mouse */
+
+    /* Estilo específico para el botón CALCULADORA */
+    .calculadora { background-color: #009688; } /* Verde azulado */
+    .calculadora:hover { background-color: #00796b; } /* Verde más oscuro al pasar el mouse */
+
+    /* Estilo específico para el botón INICIO */
+    .inicio { background-color: #ff9800; } /* Naranja */
+    .inicio:hover { background-color: #f57c00; } /* Naranja más oscuro al pasar el mouse */
+
+    /* Caja de contenido central con mensaje de bienvenida */
+    .content-box {
+      background-color: #fff; /* Fondo blanco */
+      margin: 0 auto; /* Centrado horizontal */
+      padding: 30px; /* Espaciado interno */
+      width: 80%; /* Ancho relativo al contenedor */
+      max-width: 600px; /* Ancho máximo */
+      border-radius: 10px; /* Bordes redondeados */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Sombra para destacar la caja */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado principal del portal -->
+  <header>
+    <h1>Portal de Programas</h1> <!-- Título que se muestra en la parte superior -->
+  </header>
+
+  <!-- Menú de navegación con botones para acceder a diferentes programas -->
+  <div class="menu">
+    <!-- Botón que lleva al archivo nomina.html (gestión de empleados) -->
+    <a href="nomina.html"><button class="empleado">EMPLEADO</button></a>
+
+    <!-- Botón que lleva al archivo cuadrado.html (cálculo de área de un cuadrado) -->
+    <a href="cuadrado.html"><button class="cuadro">CUADRO</button></a>
+
+    <!-- Botón que lleva al archivo calculadora.html (calculadora básica) -->
+    <a href="calculadora.html"><button class="calculadora">CALCULADORA</button></a>
+
+    <!-- Botón INICIO que no tiene enlace, puede usarse para recargar la página -->
+    <button class="inicio" onclick="location.reload()">INICIO</button>
+  </div>
+
+  <!-- Caja central con mensaje de bienvenida -->
+  <div class="content-box">
+    <p>Bienvenido al Portal de Programas</p> <!-- Mensaje de saludo -->
+    <p>Seleccione un programa de los botones superiores para comenzar</p> <!-- Instrucción para el usuario -->
+  </div>
+
+</body>
+</html>
